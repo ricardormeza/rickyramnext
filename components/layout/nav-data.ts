@@ -3,6 +3,7 @@ import {
   BarChart3,
   BookOpen,
   Bot,
+  Briefcase,
   Globe,
   Home,
   Mail,
@@ -89,6 +90,11 @@ export const navItems: NavItem[] = [
         disabled: false,
       },
     ],
+  },
+  {
+    label: "Portafolio",
+    href: "/portafolio",
+    icon: Briefcase,
   },
   {
     label: "Blog",

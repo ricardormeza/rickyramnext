@@ -40,6 +40,7 @@ const sitemapGroups = [
       { title: "Portafolio", href: "/portafolio" },
       { title: "Blog", href: "/blog" },
       { title: "Contacto", href: "/contacto" },
+      { title: "Ricardo Ramírez Meza", href: "/ricardo-ramirez-meza" },
       { title: "Cotizar", href: "/cotizar" },
       { title: "Agendar llamada", href: "/Agendar-llamada" },
     ],

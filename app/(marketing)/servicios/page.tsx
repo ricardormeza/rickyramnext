@@ -373,7 +373,7 @@ const faqs = [
   {
     question: "Garantizas primeras posiciones en Google?",
     answer:
-      "No se garantizan rankings. Lo que si garantizamos es metodologia: auditoria, optimizacion tecnica, contenido y medicion, con enfoque a resultados del negocio.",
+      "No se garantizan rankings. Lo que si garantizamos es metodología: auditoria, optimizacion tecnica, contenido y medicion, con enfoque a resultados del negocio.",
   },
 ];
 

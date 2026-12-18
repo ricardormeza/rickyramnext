@@ -279,7 +279,7 @@ export default function HomeV2Page() {
             </ScrollReveal>
             <SplitTextReveal
               as="h2"
-              text="Con presencia en Tijuana y Veracruz, y atencion remota para clientes en todo México."
+              text="Con presencia en Tijuana y Veracruz, y atención remota para clientes en todo México."
               className="text-xl font-semibold text-muted-foreground md:text-2xl"
             />
             <ScrollReveal className="fade-up text-base text-muted-foreground md:text-lg">
@@ -377,7 +377,7 @@ export default function HomeV2Page() {
             <ScrollReveal className="fade-up mt-4 text-sm text-muted-foreground md:text-base">
               <p>
                 Cada proyecto comienza entendiendo lo que tu negocio necesita
-                hoy y hacia donde quiere crecer. Con una metodologia clara,
+                hoy y hacia donde quiere crecer. Con una metodología clara,
                 combinó estrategia, creatividad y tecnología para crear
                 soluciones digitales útiles, medibles y enfocadas en generar
                 oportunidades reales.

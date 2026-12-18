@@ -24,5 +24,5 @@ export const metadata: Metadata = {
 };
 
 export default function PortafolioPage() {
-  return <PortfolioPreview />;
+  return <PortfolioPreview headingAs="h1" />;
 }

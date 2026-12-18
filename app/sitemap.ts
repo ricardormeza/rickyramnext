@@ -19,6 +19,7 @@ const STATIC_ROUTES = [
   "/precios",
   "/blog",
   "/contacto",
+  "/ricardo-ramirez-meza",
   "/cotizar",
   "/Agendar-llamada",
   "/portafolio",

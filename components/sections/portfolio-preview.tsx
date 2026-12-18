@@ -45,11 +45,25 @@ const projects: Project[] = [
     href: "https://casadelmigrantetijuana.com/",
   },
   {
-    title: "FashionRC",
-    description: "Card digital + SEO",
-    image: "/portafolio/fashionrc4.webp",
-    tags: ["WordPress", "SEO"],
-    href: "https://fashionrc.shop/",
+    title: "Dra Paola Ojeda",
+    description: "Sitio web + SEO + SEM + GA4",
+    image: "/portafolio/draojeda.webp",
+    tags: ["WordPress", "SEO", "SEM", "GA4"],
+    href: "https://draojedafisioterapia.com/",
+  },
+  {
+    title: "Summit MMA",
+    description: "Sitio web + Meta Ads",
+    image: "/portafolio/summitmma.webp",
+    tags: ["WordPress", "SEM"],
+    href: "https://summitmma.com/",
+  },
+  {
+    title: "Restaurante Catedral Terraza",
+    description: "Sitio web + SEO + GA4",
+    image: "/portafolio/catedral-terraza-papantla.webp",
+    tags: ["sitio web", "SEO", "GA4"],
+    href: "https://catedralterrazapapantla.com/",
   },
   {
     title: "Rickyram Tienda",
@@ -103,8 +117,9 @@ const projects: Project[] = [
 ];
 
 export function PortfolioPreview({
-  headingAs: Heading = "h1",
+  headingAs: Heading = "h2",
 }: PortfolioPreviewProps) {
+  const Subheading = Heading === "h1" ? "h2" : "h3";
   const prevRef = useRef<HTMLButtonElement | null>(null);
   const nextRef = useRef<HTMLButtonElement | null>(null);
   const [navElements, setNavElements] = useState<{
@@ -122,9 +137,9 @@ export function PortfolioPreview({
           <Heading className="text-2xl font-semibold tracking-tight md:text-4xl">
             Portafolio
           </Heading>
-          <h2 className="text-lg font-semibold tracking-tight md:text-2xl">
+          <Subheading className="text-lg font-semibold tracking-tight md:text-2xl">
             Trabajo real, Resultados reales.
-          </h2>
+          </Subheading>
           <p className="text-sm text-white/70 md:text-base">
             Una selección de sitios web y soluciones digitales creadas para mejorar la presencia online, comunicar mejor cada marca y conectar con sus clientes. Cada proyecto combina diseño, estrategia y tecnología según las necesidades reales del negocio.
           </p>

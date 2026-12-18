@@ -8,6 +8,7 @@ const allowedPrefixes = [
   "/precios",
   "/blog",
   "/contacto",
+  "/ricardo-ramirez-meza",
   "/cotizar",
   "/Agendar-llamada",
   "/portafolio",
