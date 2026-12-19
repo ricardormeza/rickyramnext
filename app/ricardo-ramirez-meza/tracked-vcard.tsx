@@ -21,7 +21,7 @@ export function TrackedVCard({ children }: { children: ReactNode }) {
 
   function trackClick(event: MouseEvent<HTMLElement>) {
     if (!(event.target instanceof Element)) return;
-    const link = event.target.closest('a[id^="vcard-"]');
+    const link = event.target.closest(':is(a, button)[id^="vcard-"]');
     if (!link || !getConsent()?.analytics) return;
 
     pushDataLayerEvent({

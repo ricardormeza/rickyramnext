@@ -5,6 +5,7 @@ import { ArrowUpRight, ContactRound, Mail, MessageCircle, Phone } from "lucide-r
 import { ThemeToggle } from "@/components/shared/theme-toggle";
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/lib/site";
+import { ShareCard } from "./share-card";
 import { TrackedVCard } from "./tracked-vcard";
 
 const name = "Ricardo Ramírez Meza";
@@ -87,6 +88,21 @@ export default function RicardoPage() {
         <Button asChild variant="secondary" className="mt-2 w-full">
           <Link id="vcard-portfolio" href="/portafolio">Ver portafolio <ArrowUpRight size={17} /></Link>
         </Button>
+        <section className="mt-6 border-t pt-5">
+          <h2 className="font-semibold">Comparte mi tarjeta</h2>
+          <p className="mt-1 text-sm text-muted-foreground">
+            Escanea el código QR o comparte el enlace.
+          </p>
+          <Image
+            src="/ricardo-ramirez-qr.webp"
+            alt="Código QR de la tarjeta de Ricardo Ramírez Meza"
+            width={224}
+            height={224}
+            unoptimized
+            className="mx-auto my-4 rounded-xl bg-white p-3"
+          />
+          <ShareCard url={url} name={name} />
+        </section>
       </TrackedVCard>
     </main>
   );
